@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vesti — персональний цифровий гардероб: керуй шафою, створюй образи в Look Builder та відстежуй знижки.">
+  <title>Vesti — цифровий гардероб та розумний підбір образів</title>
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tw.css">
+  <link rel="stylesheet" href="css/custom-styles.css">
+<style>@font-face{font-family:'Playfair Display';font-weight:600;src:url(f/playfair-display-latin-600-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:600;src:url(f/playfair-display-cyrillic-600-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:700;src:url(f/playfair-display-latin-700-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:700;src:url(f/playfair-display-cyrillic-700-normal.woff2)}</style></head>
+<body class="bg-cream font-sans text-base leading-relaxed text-ink antialiased">
+  <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-wine focus:px-4 focus:py-3 focus:text-white" href="#main">Перейти до змісту</a>
+
+  <header class="sticky top-0 z-50 border-b border-rule bg-cream/95 shadow-sm backdrop-blur" data-header>
+    <div class="mx-auto flex min-h-[76px] w-full max-w-container flex-wrap items-center justify-between gap-x-4 px-4 py-3 md:min-h-20 md:flex-nowrap md:px-6 lg:px-8">
+      <a class="inline-flex min-h-11 items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="index.html" aria-label="Vesti — головна сторінка">
+        <img class="h-11 w-auto invert" src="assets/icons/logo.svg" alt="" width="44" height="54">
+      </a>
+      <nav class="order-last hidden w-full flex-col gap-1 border-t border-rule py-3 md:order-none md:flex md:w-auto md:flex-1 md:flex-row md:items-center md:justify-center md:gap-6 md:border-0 md:py-0" id="site-navigation" aria-label="Головна навігація">
+        <details class="relative">
+          <summary class="flex min-h-11 cursor-pointer items-center gap-1 text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">Можливості <span class="chevron text-xs transition-transform duration-200" aria-hidden="true">▾</span></summary>
+          <ul class="mt-1 rounded-lg border border-rule bg-surface p-2 shadow-ambient md:absolute md:left-0 md:top-full md:mt-2 md:w-56">
+            <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#features">Чому Vesti</a></li>
+            <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#directions">Шість напрямів</a></li>
+            <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#capsules">Капсули</a></li>
+          </ul>
+        </details>
+        <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Look Builder</a>
+        <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#how">Як це працює</a>
+        <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#reviews">Відгуки</a>
+        <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#contacts">Контакти</a>
+      </nav>
+      <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-wine text-white hover:bg-wine-dark hidden md:inline-flex" href="#look-builder">Створити Look</a>
+      <button class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line md:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Відкрити меню" data-menu-toggle>
+        <span class="text-2xl leading-none" aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-overlay relative isolate overflow-hidden bg-wine-deep bg-cover bg-center text-cream" style="background-image:url(assets/images/hero.webp)" aria-labelledby="hero-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 relative py-16 md:py-24 lg:py-32">
+        <div class="max-w-2xl">
+          <p class="mb-4 inline-block rounded-full border border-cream/40 px-4 py-1 text-sm font-semibold">Цифровий гардероб нового покоління</p>
+          <h1 id="hero-title" class="mb-4 font-display text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">Твій цифровий гардероб та розумний підбір образів</h1>
+          <p class="mb-8 text-lg leading-relaxed text-cream/90">Керуй шафою без зусиль, створюй стильні луки за секунди у віджеті Look Builder та відстежуй знижки на бажані речі з Vesti.</p>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-cream text-wine hover:bg-linen w-full md:w-auto" href="#look-builder">Створити свій Look</a>
+            <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold border border-cream text-cream hover:bg-cream/10 w-full md:w-auto" href="#how">Як це працює</a>
+          </div>
+          <ul class="mt-10 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+            <li><strong class="block text-lg text-gold">3–5 с</strong> на вирізання фону</li>
+            <li><strong class="block text-lg text-gold">&lt; 300 мс</strong> відгук Look Builder</li>
+            <li><strong class="block text-lg text-gold">−5%</strong> поріг price-alert</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 lg:py-20" id="features" aria-labelledby="features-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Чому Vesti</p>
+          <h2 id="features-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Три речі, які економлять ранок</h2>
+        </header>
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <img class="mb-4 h-8 w-8" src="assets/icons/wardrobe.svg" alt="" width="32" height="32">
+            <h3 class="mb-2 font-display text-xl font-semibold text-ink">Фон зникає сам</h3>
+            <p class="text-base leading-relaxed text-muted">Сфотографуй річ — Vesti автоматично вирізає фон за 3–5 секунд. Без ручного обрізання.</p>
+          </article>
+          <article class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <img class="mb-4 h-8 w-8" src="assets/icons/lookbuilder.svg" alt="" width="32" height="32">
+            <h3 class="mb-2 font-display text-xl font-semibold text-ink">Look Builder</h3>
+            <p class="text-base leading-relaxed text-muted">Перетягуй речі на полотно та збирай образ миттєво — без перезавантаження сторінки.</p>
+          </article>
+          <article class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <img class="mb-4 h-8 w-8" src="assets/icons/pricealert.svg" alt="" width="32" height="32">
+            <h3 class="mb-2 font-display text-xl font-semibold text-ink">Розумні price-alerts</h3>
+            <p class="text-base leading-relaxed text-muted">Додай посилання та свій розмір — отримаєш сповіщення, щойно ціна знизиться.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="directions" aria-labelledby="directions-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Можливості</p>
+          <h2 id="directions-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Шість напрямів Vesti</h2>
+        </header>
+        <!-- Адаптивна сітка: 1 колонка → sm: 2 → lg: 3, gap-6, items-start для незалежного розкриття -->
+        <div class="grid grid-cols-1 items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-wardrobe.svg" alt="Зображення речей у цифровому гардеробі" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Цифрова шафа</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Гардероб</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Фото речей, автоматичне вирізання фону та впорядковані категорії.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Автовидалення фону</span>
+                <strong class="font-semibold text-wine">3–5 с</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Категорії та сезони</span>
+                <strong class="font-semibold text-wine">у фільтрах</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Додавання з камери або галереї</span>
+                <strong class="font-semibold text-wine">1 крок</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-lookbuilder.svg" alt="Полотно Look Builder з речами образу" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Образи</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Look Builder</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Перетягуй речі на полотно й збирай образ без перезавантаження сторінки.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Відгук віджета</span>
+                <strong class="font-semibold text-wine">&lt; 300 мс</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Перетягування речей</span>
+                <strong class="font-semibold text-wine">на полотні</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Збереження образу</span>
+                <strong class="font-semibold text-wine">1 клік</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-pricealert.svg" alt="Сповіщення про зниження ціни" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Знижки</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Price-alerts</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Додай посилання та розмір — Vesti повідомить, щойно ціна знизиться.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Поріг сповіщення</span>
+                <strong class="font-semibold text-wine">−5%</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Розмір речі</span>
+                <strong class="font-semibold text-wine">враховується</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Посилання на товар</span>
+                <strong class="font-semibold text-wine">у картці речі</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-capsules.svg" alt="Добірки капсульного гардероба" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Готові ідеї</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Капсули</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Добірки речей, які легко поєднуються: Smart Casual, Office та вечірній стиль.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Smart Casual</span>
+                <strong class="font-semibold text-wine">12 речей</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Office</span>
+                <strong class="font-semibold text-wine">10 речей</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Вечірній</span>
+                <strong class="font-semibold text-wine">8 речей</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-laundry.svg" alt="Річ у пранні позначена в гардеробі" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Порядок</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Стан речей</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Позначай, що в пранні, — такі речі не потраплять до образу.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Статус «у пранні»</span>
+                <strong class="font-semibold text-wine">блокує додавання</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Повернення в шафу</span>
+                <strong class="font-semibold text-wine">1 клік</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Підказка на полотні</span>
+                <strong class="font-semibold text-wine">role=status</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+          <article class="group flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient transition duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none motion-reduce:transition-none">
+            <img class="aspect-[3/2] w-full object-cover" src="assets/images/card-planner.svg" alt="Планер образів на тиждень" width="600" height="400" loading="lazy">
+            <div class="flex flex-1 flex-col p-6">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-muted">Планування</p>
+              <h3 class="mb-2 font-display text-2xl font-semibold text-ink">Планер тижня</h3>
+              <p class="mb-4 text-base leading-relaxed text-muted">Збери образи на весь тиждень і не думай про вибір вранці.</p>
+              <details class="mt-auto">
+                <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 border-t border-rule text-base font-semibold text-wine transition-colors hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+                  Детальніше
+                  <span class="chevron inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line text-lg leading-none transition-transform duration-200" aria-hidden="true">+</span>
+                </summary>
+                <ul class="mt-2">
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Образів на тиждень</span>
+                <strong class="font-semibold text-wine">до 7</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Копіювання образу</span>
+                <strong class="font-semibold text-wine">на інший день</strong>
+              </li>
+              <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-rule py-2.5 text-sm">
+                <span class="min-w-0 flex-1 leading-relaxed text-ink">Нагадування</span>
+                <strong class="font-semibold text-wine">ввечері</strong>
+              </li>
+                </ul>
+                <a class="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-wine underline underline-offset-4 hover:text-wine-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Спробувати в Look Builder</a>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 lg:py-20" id="look-builder" aria-labelledby="lb-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Look Builder</p>
+          <h2 id="lb-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Склади образ за 30 секунд</h2>
+        </header>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-[1fr_1.2fr_1fr]">
+          <aside class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient" aria-label="Речі гардероба">
+            <ul class="mb-4 flex flex-wrap gap-2"><li><button class="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold transition duration-200 border-wine bg-wine text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" type="button" aria-pressed="true">Усі</button></li><li><button class="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold transition duration-200 border-line bg-surface text-ink hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" type="button" aria-pressed="false">Верх</button></li><li><button class="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold transition duration-200 border-line bg-surface text-ink hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" type="button" aria-pressed="false">Низ</button></li><li><button class="inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold transition duration-200 border-line bg-surface text-ink hover:bg-linen focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" type="button" aria-pressed="false">Взуття</button></li></ul>
+            <ul class="grid grid-cols-2 gap-3"><li class="flex flex-col rounded-lg border border-rule bg-cream p-3"><span class="text-sm font-semibold text-ink">Светр оверсайз</span><span class="text-xs text-muted">Верх · Осінь</span></li><li class="flex flex-col rounded-lg border border-rule bg-cream p-3"><span class="text-sm font-semibold text-ink">Джинси mom</span><span class="text-xs text-muted">Низ · Всесезон</span></li><li class="flex flex-col rounded-lg border border-rule bg-cream p-3"><span class="text-sm font-semibold text-ink">Тренч</span><span class="text-xs text-muted">Верхній одяг</span></li><li class="flex flex-col rounded-lg border border-rule bg-cream p-3"><span class="text-sm font-semibold text-ink">Лофери</span><span class="text-xs text-muted">Взуття · Осінь</span></li></ul>
+          </aside>
+          <figure class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient flex flex-col items-center justify-center text-center">
+            <svg class="mb-3 h-auto w-40 max-w-full" viewBox="0 0 220 300" role="img" aria-label="Приклад образу на полотні: бордовий верх і темні штани">
+              <path d="M70 20l40 18 40-18 46 26-16 38-20-8v84H60V76l-20 8-16-38 46-26z" fill="#6B1E2E"/>
+              <path d="M66 166h88l8 110h-34l-18-80-18 80H58l8-110z" fill="#2B1B1F" fill-opacity="0.85"/>
+            </svg>
+            <figcaption class="text-sm text-muted">Перетягни речі сюди · 3 речі на полотні</figcaption>
+          </figure>
+          <div class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient flex flex-col gap-3 md:col-span-2 lg:col-span-1">
+            <h3 class="font-display text-xl font-semibold text-ink">Образ «Осінній вівторок»</h3>
+            <p class="rounded-lg bg-warnbg p-3 text-sm text-warning" role="status">Сорочка зараз у пранні — її не можна додати до образу.</p>
+            <button class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-wine text-white hover:bg-wine-dark w-full" type="button">Зберегти Look</button>
+            <button class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold border border-wine text-wine hover:bg-wine/10 w-full" type="button">Очистити полотно</button>
+            <button class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-wine text-white hover:bg-wine-dark w-full" type="button" disabled>Поділитися (скоро)</button>
+            <p class="text-sm font-semibold text-success">Усі зміни збережено</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="how" aria-labelledby="how-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Як це працює</p>
+          <h2 id="how-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Три кроки до порядку в шафі</h2>
+        </header>
+        <ol class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <li class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient"><span class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-wine font-semibold text-white" aria-hidden="true">1</span><h3 class="mb-1 font-display text-xl font-semibold text-ink">Сфотографуй річ</h3><p class="text-base text-muted">Додай фото з камери або галереї.</p></li>
+          <li class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient"><span class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-wine font-semibold text-white" aria-hidden="true">2</span><h3 class="mb-1 font-display text-xl font-semibold text-ink">Фон зникне сам</h3><p class="text-base text-muted">Автовидалення фону за кілька секунд.</p></li>
+          <li class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient"><span class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-wine font-semibold text-white" aria-hidden="true">3</span><h3 class="mb-1 font-display text-xl font-semibold text-ink">Комбінуй у віджеті</h3><p class="text-base text-muted">Збери образ у Look Builder і збережи.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 lg:py-20" id="capsules" aria-labelledby="caps-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Готові ідеї</p>
+          <h2 id="caps-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Популярні капсули</h2>
+        </header>
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient">
+            <div class="h-28 bg-wine md:h-32" aria-hidden="true"></div>
+            <div class="p-6">
+              <h3 class="mb-2 font-display text-xl font-semibold text-ink">Smart Casual</h3>
+              <p class="mb-3 text-base leading-relaxed text-muted">Базові речі, які легко поєднати між собою на будь-який день тижня.</p>
+              <p class="text-sm font-semibold text-wine">12 речей · Осінь</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient">
+            <div class="h-28 bg-wine-deep md:h-32" aria-hidden="true"></div>
+            <div class="p-6">
+              <h3 class="mb-2 font-display text-xl font-semibold text-ink">Office</h3>
+              <p class="mb-3 text-base leading-relaxed text-muted">Стримані силуети для роботи та навчання: піджак, сорочка, класичні штани.</p>
+              <p class="text-sm font-semibold text-wine">10 речей · Всесезон</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-rule bg-surface shadow-ambient">
+            <div class="h-28 bg-ink md:h-32" aria-hidden="true"></div>
+            <div class="p-6">
+              <h3 class="mb-2 font-display text-xl font-semibold text-ink">Вечірній</h3>
+              <p class="mb-3 text-base leading-relaxed text-muted">Акцентні речі для вечора: шовк, оксамит і мінімум аксесуарів.</p>
+              <p class="text-sm font-semibold text-wine">8 речей · Зима</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="reviews" aria-labelledby="rev-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Відгуки</p>
+          <h2 id="rev-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Що кажуть користувачки</h2>
+        </header>
+        <p class="mb-6 text-sm text-muted">Відгуки навчальні, подані як приклади.</p>
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <figure class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <blockquote><p class="mb-4 font-display text-lg italic leading-relaxed text-ink">Нарешті бачу, що в мене чисте, а що в пранні. Ранок без хаосу перед шафою!</p></blockquote>
+            <figcaption class="text-sm text-muted">Олена, 24 · студентка, Львів</figcaption>
+          </figure>
+          <figure class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <blockquote><p class="mb-4 font-display text-lg italic leading-relaxed text-ink">Price-alert спрацював на кросівки мого розміру — заощадила 1 200 грн.</p></blockquote>
+            <figcaption class="text-sm text-muted">Ірина, 31 · маркетологиня, Київ</figcaption>
+          </figure>
+          <figure class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">
+            <blockquote><p class="mb-4 font-display text-lg italic leading-relaxed text-ink">Look Builder — як гра: за хвилину зібрала образи на весь тиждень.</p></blockquote>
+            <figcaption class="text-sm text-muted">Софія, 19 · студентка, Одеса</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 lg:py-20" id="feedback" aria-labelledby="fb-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
+        <div>
+          <h2 id="fb-title" class="mb-3 font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Маєш питання чи ідею?</h2>
+          <p class="text-base leading-relaxed text-muted">Напиши нам — відповімо протягом доби та врахуємо побажання в наступних оновленнях.</p>
+        </div>
+        <form class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient flex flex-col gap-4" action="#" method="post">
+          <div class="flex flex-col gap-1.5"><label for="name" class="text-sm font-semibold text-ink">Ім’я</label><input id="name" name="name" type="text" required class="w-full min-h-11 rounded-lg border border-line bg-surface px-3 py-2 text-base text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"></div>
+          <div class="flex flex-col gap-1.5"><label for="email" class="text-sm font-semibold text-ink">Email</label><input id="email" name="email" type="email" required class="w-full min-h-11 rounded-lg border border-line bg-surface px-3 py-2 text-base text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"></div>
+          <div class="flex flex-col gap-1.5"><label for="message" class="text-sm font-semibold text-ink">Повідомлення</label><textarea id="message" name="message" rows="4" required class="w-full min-h-11 rounded-lg border border-line bg-surface px-3 py-2 text-base text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"></textarea></div>
+          <button class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-wine text-white hover:bg-wine-dark w-full md:w-auto md:self-start" type="submit">Надіслати повідомлення</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="bg-wine text-cream" aria-labelledby="cta-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 flex flex-col items-start justify-between gap-6 py-12 md:flex-row md:items-center">
+        <h2 id="cta-title" class="font-display text-3xl font-bold leading-tight md:text-4xl">Готова навести лад у шафі?</h2>
+        <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-cream text-wine hover:bg-linen w-full md:w-auto" href="#look-builder">Почати безкоштовно</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="scroll-mt-[var(--header-offset,88px)] bg-ink py-12 font-sans text-stone-200" id="contacts">
+    <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <img class="mb-3 h-11 w-auto" src="assets/icons/logo.svg" alt="Vesti" width="44" height="54" loading="lazy">
+        <p class="text-sm leading-relaxed">Vesti — персональний цифровий гардероб. Менше хаосу в шафі — більше стилю щодня.</p>
+      </div>
+      <nav aria-label="Навігація у підвалі">
+        <h2 class="mb-2 font-display text-lg font-semibold text-white">Розділи</h2>
+        <ul class="text-sm">
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#features">Можливості</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Look Builder</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#capsules">Капсули</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Корисні посилання">
+        <h2 class="mb-2 font-display text-lg font-semibold text-white">Корисне</h2>
+        <ul class="text-sm">
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#how">Як це працює</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#reviews">Відгуки</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#feedback">Зворотний зв’язок</a></li>
+        </ul>
+      </nav>
+      <address class="not-italic">
+        <p class="mb-2 font-display text-lg font-semibold text-white">Контакти</p>
+        <ul class="text-sm">
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="mailto:hello@vesti.example">hello@vesti.example</a></li>
+          <li class="flex min-h-11 items-center">Львів, Україна</li>
+        </ul>
+      </address>
+    </div>
+    <p class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 mt-10 border-t border-white/10 pt-6 text-sm">© 2026 Vesti. Навчальний проєкт, НУ «Львівська політехніка».</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
