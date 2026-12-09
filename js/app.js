@@ -5,7 +5,7 @@
   const nav = document.getElementById('site-navigation');
   if (!header || !toggle || !nav) return;
 
-  const mq = window.matchMedia('(min-width: 768px)');
+  const mq = window.matchMedia('(min-width: 1024px)');
 
   function setOpen(open) {
     toggle.setAttribute('aria-expanded', String(open));

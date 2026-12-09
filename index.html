@@ -20,14 +20,14 @@
   <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-wine focus:px-4 focus:py-3 focus:text-white" href="#main">Перейти до змісту</a>
 
   <header class="sticky top-0 z-50 border-b border-rule bg-cream/95 shadow-sm backdrop-blur" data-header>
-    <div class="mx-auto flex min-h-[76px] w-full max-w-container flex-wrap items-center justify-between gap-x-4 px-4 py-3 md:min-h-20 md:flex-nowrap md:px-6 md:px-8">
+    <div class="mx-auto flex min-h-[76px] w-full max-w-container flex-wrap items-center justify-between gap-x-4 px-4 py-3 lg:min-h-20 lg:flex-nowrap lg:px-6 lg:px-8">
       <a class="inline-flex min-h-11 items-center focus-ring" href="index.html" aria-label="Vesti — головна сторінка">
         <img class="h-11 w-auto invert" src="assets/icons/logo.svg" alt="" width="44" height="54">
       </a>
-      <nav class="order-last hidden w-full flex-col gap-1 border-t border-rule py-3 md:order-none md:flex md:w-auto md:flex-1 md:flex-row md:items-center md:justify-center md:gap-6 md:border-0 md:py-0" id="site-navigation" aria-label="Головна навігація">
+      <nav class="order-last hidden w-full flex-col gap-1 border-t border-rule py-3 lg:order-none lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-center lg:gap-6 lg:border-0 lg:py-0" id="site-navigation" aria-label="Головна навігація">
         <details class="relative">
           <summary class="flex min-h-11 cursor-pointer items-center gap-1 text-base font-medium text-ink hover:text-wine focus-ring">Можливості <span class="chevron text-xs transition-transform duration-200" aria-hidden="true">▾</span></summary>
-          <ul class="mt-1 rounded-lg border border-rule bg-surface p-2 shadow-ambient md:absolute md:left-0 md:top-full md:mt-2 md:w-56">
+          <ul class="mt-1 rounded-lg border border-rule bg-surface p-2 shadow-ambient lg:absolute lg:left-0 lg:top-full lg:mt-2 lg:w-56">
             <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-ring" href="#features">Чому Vesti</a></li>
             <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-ring" href="#directions">Шість напрямів</a></li>
             <li><a class="flex min-h-11 items-center rounded-lg px-3 text-sm hover:bg-linen focus-ring" href="#capsules">Капсули</a></li>
@@ -39,8 +39,8 @@
         <a class="nav-link" href="#reviews">Відгуки</a>
         <a class="nav-link" href="#contacts">Контакти</a>
       </nav>
-      <a class="btn-primary hidden md:inline-flex" href="#look-builder">Створити Look</a>
-      <button class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line md:hidden focus-ring" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Відкрити меню" data-menu-toggle>
+      <a class="btn-primary hidden lg:inline-flex" href="#look-builder">Створити Look</a>
+      <button class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line lg:hidden focus-ring" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Відкрити меню" data-menu-toggle>
         <span class="text-2xl leading-none" aria-hidden="true">☰</span>
       </button>
     </div>
@@ -48,6 +48,12 @@
 
   <main id="main">
     <section class="hero-overlay relative isolate overflow-hidden bg-wine-deep bg-cover bg-center text-cream" style="background-image:url(assets/images/hero.webp)" aria-labelledby="hero-title">
+      <!-- VIDEO START: фонове локальне відео. muted+playsinline+autoplay+loop дозволяють автозапуск на мобільних;
+           poster показується до завантаження; motion-reduce:hidden вимикає анімацію за налаштуванням ОС. -->
+      <video class="absolute inset-0 -z-10 h-full w-full object-cover motion-reduce:hidden" autoplay muted loop playsinline preload="none" poster="assets/images/hero.webp" aria-hidden="true" tabindex="-1">
+        <source src="assets/video/hero.mp4" type="video/mp4">
+      </video>
+      <!-- VIDEO END -->
 
       <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 relative py-16 md:py-24 lg:py-32">
         <div class="max-w-2xl">
