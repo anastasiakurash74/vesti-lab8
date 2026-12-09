@@ -5,17 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Vesti — персональний цифровий гардероб: керуй шафою, створюй образи в Look Builder та відстежуй знижки.">
   <title>Vesti — цифровий гардероб та розумний підбір образів</title>
-  
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/tw.css">
-  <link rel="stylesheet" href="css/custom-styles.css">
-<style>@font-face{font-family:'Playfair Display';font-weight:600;src:url(f/playfair-display-latin-600-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:600;src:url(f/playfair-display-cyrillic-600-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:700;src:url(f/playfair-display-latin-700-normal.woff2)}@font-face{font-family:'Playfair Display';font-weight:700;src:url(f/playfair-display-cyrillic-700-normal.woff2)}</style></head>
+  <link rel="stylesheet" href="css/tailwind.css">
+</head>
 <body class="bg-cream font-sans text-base leading-relaxed text-ink antialiased">
   <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-wine focus:px-4 focus:py-3 focus:text-white" href="#main">Перейти до змісту</a>
 
   <header class="sticky top-0 z-50 border-b border-rule bg-cream/95 shadow-sm backdrop-blur" data-header>
-    <div class="mx-auto flex min-h-[76px] w-full max-w-container flex-wrap items-center justify-between gap-x-4 px-4 py-3 md:min-h-20 md:flex-nowrap md:px-6 lg:px-8">
+    <div class="mx-auto flex min-h-[76px] w-full max-w-container flex-wrap items-center justify-between gap-x-4 px-4 py-3 md:min-h-20 md:flex-nowrap md:px-6 md:px-8">
       <a class="inline-flex min-h-11 items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="index.html" aria-label="Vesti — головна сторінка">
         <img class="h-11 w-auto invert" src="assets/icons/logo.svg" alt="" width="44" height="54">
       </a>
@@ -30,7 +26,8 @@
         </details>
         <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#look-builder">Look Builder</a>
         <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#how">Як це працює</a>
-        <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#reviews">Відгуки</a>
+<a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#media">Відео</a>
+                <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#reviews">Відгуки</a>
         <a class="flex min-h-11 items-center text-base font-medium text-ink hover:text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#contacts">Контакти</a>
       </nav>
       <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-wine text-white hover:bg-wine-dark hidden md:inline-flex" href="#look-builder">Створити Look</a>
@@ -42,6 +39,7 @@
 
   <main id="main">
     <section class="hero-overlay relative isolate overflow-hidden bg-wine-deep bg-cover bg-center text-cream" style="background-image:url(assets/images/hero.webp)" aria-labelledby="hero-title">
+
       <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 relative py-16 md:py-24 lg:py-32">
         <div class="max-w-2xl">
           <p class="mb-4 inline-block rounded-full border border-cream/40 px-4 py-1 text-sm font-semibold">Цифровий гардероб нового покоління</p>
@@ -51,7 +49,8 @@
             <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold bg-cream text-wine hover:bg-linen w-full md:w-auto" href="#look-builder">Створити свій Look</a>
             <a class="inline-flex min-h-11 items-center justify-center rounded-lg px-6 py-3 text-center text-base font-semibold transition duration-200 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold border border-cream text-cream hover:bg-cream/10 w-full md:w-auto" href="#how">Як це працює</a>
           </div>
-          <ul class="mt-10 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+          <p class="mt-10 text-xs font-semibold uppercase tracking-widest text-cream/80">Цільові показники продукту</p>
+          <ul class="mt-3 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
             <li><strong class="block text-lg text-gold">3–5 с</strong> на вирізання фону</li>
             <li><strong class="block text-lg text-gold">&lt; 300 мс</strong> відгук Look Builder</li>
             <li><strong class="block text-lg text-gold">−5%</strong> поріг price-alert</li>
@@ -351,7 +350,17 @@
       </div>
     </section>
 
-    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="reviews" aria-labelledby="rev-title">
+    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="media" aria-labelledby="media-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Натхнення</p>
+          <h2 id="media-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Відео</h2>
+        </header>
+        <div class="flex aspect-video w-full items-center justify-center rounded-2xl border border-dashed border-line bg-surface text-muted">Тут буде відео</div>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 lg:py-20" id="reviews" aria-labelledby="rev-title">
       <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
         <header class="mb-8 max-w-2xl md:mb-10">
           <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Відгуки</p>
@@ -371,6 +380,19 @@
             <blockquote><p class="mb-4 font-display text-lg italic leading-relaxed text-ink">Look Builder — як гра: за хвилину зібрала образи на весь тиждень.</p></blockquote>
             <figcaption class="text-sm text-muted">Софія, 19 · студентка, Одеса</figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-linen/50 py-12 md:py-16 lg:py-20" id="visit" aria-labelledby="visit-title">
+      <div class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8">
+        <header class="mb-8 max-w-2xl md:mb-10">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-wine">Контакти</p>
+          <h2 id="visit-title" class="font-display text-3xl font-bold leading-tight text-ink md:text-4xl">Контакти</h2>
+        </header>
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+          <div class="flex h-80 items-center justify-center rounded-2xl border border-dashed border-line bg-surface text-muted lg:col-span-2">Тут буде карта</div>
+          <div class="rounded-2xl border border-rule bg-surface p-6 shadow-ambient">Тут буде інформер</div>
         </div>
       </div>
     </section>
@@ -417,6 +439,9 @@
         <ul class="text-sm">
           <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#how">Як це працює</a></li>
           <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#reviews">Відгуки</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#media">Відео</a></li>
+          <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#visit">Карта та погода</a></li>
+          
           <li><a class="inline-flex min-h-11 items-center text-stone-200 transition-colors hover:text-white hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold" href="#feedback">Зворотний зв’язок</a></li>
         </ul>
       </nav>
@@ -431,6 +456,6 @@
     <p class="mx-auto w-full max-w-container px-4 md:px-6 lg:px-8 mt-10 border-t border-white/10 pt-6 text-sm">© 2026 Vesti. Навчальний проєкт, НУ «Львівська політехніка».</p>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
